@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/assets/banner.svg" alt="VeriTrace — Evolving Mental Models for Deep Research Agents" width="100%"></p>
 
+<h1 align="center">VeriTrace: Evolving Mental Models for Deep Research Agents</h1>
+
 <p align="center">
   <a href="https://arxiv.org/abs/2605.26081"><img src="https://img.shields.io/badge/Paper-arXiv%3A2605.26081-b31b1b" alt="Paper"></a>
   <a href="https://arxiv.org/abs/2605.26081"><img src="https://img.shields.io/badge/Findings-EMNLP%202026-4f46e5" alt="Accepted to Findings of EMNLP 2026"></a>
@@ -7,7 +9,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue" alt="Apache 2.0"></a>
 </p>
 
-<p align="center"><strong>Deep research with an evolving understanding of the task.</strong><br>VeriTrace organizes questions, findings and unresolved dependencies in a cognitive graph, then turns source evidence into a cited report.</p>
+<p align="center"><strong>An open-source deep research framework with evolving cognitive graphs.</strong><br>VeriTrace organizes questions, findings and unresolved dependencies in a cognitive graph, then turns source evidence into a cited report.</p>
 
 <p align="center"><a href="https://wolfgaga.github.io/VeriTrace/">Project page</a> · <a href="https://wolfgaga.github.io/VeriTrace/demo/">Interactive demo</a> · <a href="https://wolfgaga.github.io/VeriTrace/#demo">Video</a> · <a href="https://arxiv.org/abs/2605.26081">Paper</a> · <a href="#quickstart">Quickstart</a></p>
 
